@@ -1,4 +1,4 @@
-Hi, I'm Güzide 👋
+Hi, I'm Güzide.
 Computer Engineering student at Ondokuz Mayıs University, interested in backend development, Python, Java and AI.
 
 🔧 Interned at Vestel, building Python tools for Smart TV performance testing and DVB-I data validation
